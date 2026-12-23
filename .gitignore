@@ -1,0 +1,5 @@
+bank_data.json
+bank_data.json.tmp
+__pycache__/
+*.pyc
+.DS_Store
